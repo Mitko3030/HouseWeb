@@ -1,0 +1,79 @@
+.div--title{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #191970;
+    padding: 0 32px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+
+}
+.nav-links {
+    margin-left: auto;
+    display: flex;
+}
+.title{
+    color: #fff;
+    padding: 24px 24px 16px 0;
+    margin: 0;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+.div--title .nav-links a{
+    text-decoration: none;
+    color: #fff;
+    background: transparent;
+    padding: 20px 20px;
+    margin: 0 4px;
+    border: none;
+    border-radius: 10%;
+    transition: background 0.7s ease, color 0.7s ease;
+    font-size: 1.1rem;
+    -ms-flex-align: end;
+}
+
+
+
+.nav-links a:not(.active):hover {
+    background: #5d2eef;
+    color: #fff;
+}
+.nav-links a.active {
+    background: #fff;
+    color: #191970;
+    font-weight: bold;
+    border-radius: 10%;
+}
+
+
+.header--phone{
+    color:white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-self: center;
+    padding-right:4vh;
+    padding-right: 0;
+    
+}
+a .first{
+    padding-left: 0;
+}
+.header--phone::after{
+    content: '';
+    display: block;
+    margin: auto 0px auto 10px;
+    width: 5px;
+    height: 5px;
+    /*background: linear-gradient(90deg, #5d2eef 60%, #a4d3ff 100%);*/
+    background: white;
+    border-radius: 3px;
+}
+.fa-phone{
+    color:white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-self: center;
+    padding-right: 1vw;
+    font-size: 1.6rem;
+}
