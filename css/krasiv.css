@@ -112,7 +112,111 @@ body{
   margin-top: 7%;
   margin-left: 2.5%;
   margin-right: 2.5%;
-  border-radius: 5%;
+  border-radius: 10px;
   padding: 0px 10px;
+  width: 450px;
   
+}
+
+
+.services-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    max-width: 1100px;
+    margin: 48px auto;
+    padding: 0 16px;
+}
+.service-card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(93,46,239,0.10);
+    padding: 32px 28px 24px 28px;
+    transition: box-shadow 0.3s, transform 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    margin-top: 20px;
+}
+.service-card:hover {
+    box-shadow: 0 8px 32px rgba(93,46,239,0.18);
+    transform: translateY(-6px) scale(1.03);
+}
+.service-card h3 {
+    color: #000;
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+.service-card p, .service-card ul {
+    color: #222;
+    font-size: 1.08rem;
+    margin-bottom: 0;
+}
+.service-card ul {
+    padding-left: 18px;
+    margin-top: 8px;
+}
+/* Section title */
+.services-title {
+    text-align: center;
+    font-size: 2.3rem;
+    color: #5d2eef;
+    margin-top: 48px;
+    margin-bottom: 16px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+
+.service-card--button {
+    background: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 0;
+    justify-self: center;
+    font-size: 3rem;
+    align-self: center;
+    outline: none;
+    grid-column: 1 / -1;
+    text-align: center;
+}
+.service-card--button:hover {
+    box-shadow: 0 8px 32px rgba(93,46,239,0.18);
+    transform: translateY(-6px) scale(1.03);
+}
+.service-card--button button {
+    font-size: 2rem;
+    padding: 18px 48px;
+    min-width: 260px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    background: #5d2eef;
+    color: #fff;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+    box-shadow: none;
+    margin: 64px auto 0 auto;
+    display: block;
+}
+.service-card--button button:focus {
+    outline: none;
+    box-shadow: none;
+}
+.service-card--button button:hover {
+    background: #191970;
+    color: #fff;
+    transform: scale(1.04);
+}
+button:focus {
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.5);  
 }
