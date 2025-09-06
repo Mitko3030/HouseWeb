@@ -2,8 +2,8 @@ body{
   margin: 0;
   height: 200vh;
   padding-top: 60px;
-  font-family: "Marck Script", cursive;
-  background-color: #BABABA;
+  /*font-family: "Marck Script", cursive;*/
+  background-color: #111;
 }
 .header--div{
     background: black;
@@ -42,3 +42,77 @@ body{
   padding: 0;
 }
 
+
+/*Body*/
+
+/* Hero Section Styling */
+.hero {
+  position: relative;
+  height: 100vh; 
+  background: url('/snimkavhod.png') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0, 0.6)
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1; 
+  max-width: 700px;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #0077b6;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #023e8a; 
+}
+
+
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 100%; height: 150px;
+  background: linear-gradient(to bottom, transparent, #111); 
+}
+
+
+
+.info--div{
+  background-color: white;
+  margin-top: 7%;
+  margin-left: 2.5%;
+  margin-right: 2.5%;
+  border-radius: 5%;
+  padding: 0px 10px;
+  
+}
