@@ -3,36 +3,34 @@ const header = document.getElementById("mainHeader");
 
 window.addEventListener("scroll", () => {
   if (window.scrollY > lastScrollY) {
-    // scrolling down → hide header
     header.classList.add("hidden");
   } else {
-    // scrolling up → show header
     header.classList.remove("hidden");
   }
   lastScrollY = window.scrollY;
 });
 
-
-
-
-
+// ===============================
+// Slideshow
+// ===============================
 let slides = document.querySelectorAll(".slideshow img");
 let current = 0;
-let slideInterval = setInterval(changeSlide, 5000);
+let slideInterval = setInterval(() => changeSlide(true), 5000);
 
-const dots = document.querySelectorAll('.slideshow-dot');
+const dots = document.querySelectorAll(".slideshow-dot");
 function updateDots() {
   dots.forEach((dot, idx) => {
-    dot.classList.toggle('active', idx === current);
+    dot.classList.toggle("active", idx === current);
   });
 }
 dots.forEach((dot, idx) => {
-  dot.addEventListener('click', () => {
+  dot.addEventListener("click", () => {
     clearInterval(slideInterval);
     slides[current].classList.remove("active");
     current = idx;
     slides[current].classList.add("active");
     updateDots();
+    slideInterval = setInterval(() => changeSlide(true), 5000); // restart autoplay
   });
 });
 
@@ -46,5 +44,24 @@ function changeSlide(next = true) {
   slides[current].classList.add("active");
   updateDots();
 }
-updateDots();
 
+// ===============================
+// Prev / Next Buttons
+// ===============================
+const prevBtn = document.querySelector(".slideshow .prev");
+const nextBtn = document.querySelector(".slideshow .next");
+
+prevBtn.addEventListener("click", () => {
+  clearInterval(slideInterval);
+  changeSlide(false);
+  slideInterval = setInterval(() => changeSlide(true), 5000);
+});
+
+nextBtn.addEventListener("click", () => {
+  clearInterval(slideInterval);
+  changeSlide(true);
+  slideInterval = setInterval(() => changeSlide(true), 5000);
+});
+
+// Init
+updateDots();
